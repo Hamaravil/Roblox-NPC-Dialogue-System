@@ -1,0 +1,21 @@
+{
+  "name": "RobloxNPCDialogueSystem",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "DialogueSystem": {
+        "$path": "src/ReplicatedStorage/DialogueSystem"
+      }
+    },
+    "ServerScriptService": {
+      "DialogueServer": {
+        "$path": "src/ServerScriptService/DialogueServer.server.lua"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "src/StarterPlayer/StarterPlayerScripts"
+      }
+    }
+  }
+}
